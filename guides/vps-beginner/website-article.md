@@ -1,19 +1,10 @@
-章编辑信息（待发布）
-
-SEO 标题：VPS 新手入门教程：SSH 登录、安全配置、网站部署与备份 | UNBOX
-URL 路径建议：/guides/vps-beginner/
-描述：面向个人和中小企业的 VPS 入门教程，以 Ubuntu 24.04 为例，讲解 Mac、Windows 首次 SSH 登录、密钥与防火墙、Nginx HTTPS 网站部署、异机备份和常见故障排查。
-文章 H1：VPS 新手入门：从首次登录到网站上线与数据备份
-分类建议：新手指南
-版本：1.0
-核查日期：2026-12-07
-状态：待审核，未发布
-
-发布说明：下方正文可直接用作文章，配套 HTML 包含完整正文。canonical、正式下载链接、作者、实际发布日期与结构化数据应在确认正式地址后由 CMS 填写，不编造 URL 和评价数据。站内文章使用一个 H1；用普通 HTML 展示正文，保留代码块和官方参考链接。PDF 与 Markdown 下载卡片可放在导语后，其他社区板块可复用卡片并链接到本文章，避免重复发布整篇正文。核查日期不等同于发布日期。
-
----
-
 # VPS 新手入门：从首次登录到网站上线与数据备份
+
+官网已发布：https://unboxvps.com/vps-beginner-guide/
+
+PDF 下载：https://unboxvps.com/wp-content/uploads/2026/12/unbox-vps-handbook-v1.0.pdf
+
+通用手册：[README.md](README.md)
 
 版本：1.0｜核查日期：2026-12-07｜适用读者：个人用户、小团队和中小企业的网站维护者。
 
