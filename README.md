@@ -1,4 +1,26 @@
-# 搬瓦工 VPS 新手服务器入门
+# UNBOX VPS 新手入门指南
+
+## 新版：通用 VPS 入门手册
+
+面向个人用户、小团队和中小企业，以 Ubuntu 24.04 LTS 为例，兼顾 Mac 和 Windows。覆盖购买后的首次登录、SSH 密钥与防火墙配置、HTTPS 网站部署、异机备份、恢复演练和常见故障排查。
+
+**新手建议从通用手册开始：**
+
+- [在线阅读通用手册](guides/vps-beginner/README.md)
+- [下载 PDF 手册（v1.0，9 页）](https://unboxvps.com/wp-content/uploads/2026/12/unbox-vps-handbook-v1.0.pdf)
+- [获取 Markdown 源码](https://raw.githubusercontent.com/zhenz2699-stack/unbox-guide/main/guides/vps-beginner/README.md)（打开后另存为 `.md` 文件，或在 GitHub 文件页面选择 Download raw file）
+- [阅读官网文章](https://unboxvps.com/vps-beginner-guide/)
+- [查看官网文章 Markdown 版](guides/vps-beginner/website-article.md)
+
+> **操作前必读：**先放行实际 SSH 端口，再启用防火墙；验证新窗口可以登录后再关闭旧会话；重装前先完成异机备份并验证恢复。步骤已做文档核查，尚未在真实 VPS 上完成端到端测试。
+
+版本：1.0｜核查日期：2026-12-07
+
+---
+
+## 原有资料：搬瓦工 Mac / Windows 指南
+
+以下保留原有内容与链接，供历史及特定场景参考。通用初始化和安全步骤请优先参考上方新版手册；分享报错前应遮盖密码、私钥、令牌等敏感信息。
 
 电脑下载 WorkBuddy、QoderWork 或者其他本地 AI，直接把对应你电脑的链接发给 AI 就可以直接安装。如果不知道自己适合哪款，可以在[搬瓦工选型参考](https://unboxvps.com/)选择合适自己的。
 
